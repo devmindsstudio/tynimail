@@ -7,7 +7,7 @@ This directory contains custom fonts for the Blockchain Explorer application.
 The application expects the following font files:
 
 1. **BlockchainFont-Regular.woff2** and **BlockchainFont-Regular.woff**
-   - Regular weight font for the main UI
+   - Regular weight font for the main UI.
 
 2. **BlockchainFont-Bold.woff2** and **BlockchainFont-Bold.woff**
    - Bold weight font for headings
